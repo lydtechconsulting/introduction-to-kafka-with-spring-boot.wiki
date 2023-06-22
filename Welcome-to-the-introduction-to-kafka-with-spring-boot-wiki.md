@@ -1,5 +1,6 @@
 
 ### How to Compare Branches 
+<DON'T CHANGE THE TITLE OF THIS SECTION AS IT IS LINKED TO FROM THE README>
 Getting an error, but cannot find what is different from lesson source code.
 Sometimes it can be a very small difference. You can use Git to report the differences between your code and the example source code for the lesson.
 
