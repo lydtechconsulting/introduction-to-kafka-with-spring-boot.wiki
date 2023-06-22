@@ -7,7 +7,7 @@ Sometimes it can be a very small difference. You can use Git to report the diffe
 
 Note: This will only work if you've forked the original source code example to your GitHub repository.
 
-Commit all of your changes.
-Add remote for original repo - git remote add sfgRepo github_url
-Fetch remote - git fetch sfgRepo
-Run diff - git diff HEAD..sfgRepo/master <- update branch name from master to desired branch for lesson
+* Commit all of your changes.
+* Add remote for original repo - git remote add sfgRepo github_url
+* Fetch remote - git fetch sfgRepo
+* Run diff - git diff HEAD..sfgRepo/master <- update branch name from master to desired branch for lesson
