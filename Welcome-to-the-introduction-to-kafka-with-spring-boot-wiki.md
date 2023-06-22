@@ -1,5 +1,3 @@
-# Welcome to the introduction-to-kafka-with-spring-boot wiki!
-
 
 ### How to Compare Branches 
 Getting an error, but cannot find what is different from lesson source code.
