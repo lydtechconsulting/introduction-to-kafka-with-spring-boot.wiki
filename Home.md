@@ -1,7 +1,8 @@
 # Welcome to the introduction-to-kafka-with-spring-boot wiki!
 
 
-### Getting an error, but cannot find what is different from lesson source code.
+### How to Compare Branches 
+Getting an error, but cannot find what is different from lesson source code.
 Sometimes it can be a very small difference. You can use Git to report the differences between your code and the example source code for the lesson.
 
 Note: This will only work if you've forked the original source code example to your GitHub repository.
