@@ -24,18 +24,19 @@ If you see this web page, you need to view the Spring Boot console messages to d
 
 **Project wont start. Getting error: java.net.BindException: Address already in use**
 May see in console log:
+```
+***************************
+APPLICATION FAILED TO START
+***************************
 
-`***************************`
-`APPLICATION FAILED TO START`
-`***************************`
+Description:
 
-`Description:`
+The Tomcat connector configured to listen on port 8080 failed to start. The port may already be in use or the connector may be misconfigured.
 
-`The Tomcat connector configured to listen on port 8080 failed to start. The port may already be in use or the connector may be misconfigured.`
+Action:
 
-`Action:`
-
-`Verify the connector's configuration, identify and stop any process that's listening on port 8080, or configure this application to listen on another port.`
+Verify the connector's configuration, identify and stop any process that's listening on port 8080, or configure this application to listen on another port.
+```
 
 This means another application is already running on port 8080. You need to find and stop the other application.
 
