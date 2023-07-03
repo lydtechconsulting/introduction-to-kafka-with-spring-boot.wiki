@@ -40,7 +40,7 @@ Verify the connector's configuration, identify and stop any process that's liste
 
 This means another application is already running on port 8080. You need to find and stop the other application.
 
-### How to Compare Branches
+**How to Compare Branches**
 
 Getting an error, but cannot find what is different from lesson source code.
 Sometimes it can be a very small difference. You can use Git to report the differences between your code and the example source code for the lesson.
@@ -72,3 +72,29 @@ Or has the bean been declared in a Java configuration class using the @Bean anno
 Is the package of the Java class or configuration class being scanned?
 By default, Spring Boot will do a component scan of the package of the main application class, and all sub-packages. A common mistake is to create a package outside of this package structure. (thus, Spring does not 'see' the configuration)
 If the component is not under the package of the main application class, use the @ComponentScan annotation. See this [link](https://springframework.guru/spring-component-scan/) for additional information.
+
+**How to use the source code of the course?**
+
+Source code for this course is in Github. Code-centric lectures have a Resources Available link on the Udemy player.
+
+On clicking it, you will find Starting Source and Ending Source links for that Lecture. Starting Source points to the Github repo branch that contains the starter code for the lecture. Ending Source points to the Github repo branch that contains the final code of the lecture. To get the best out of the course:
+
+* Fork/clone the repo.
+* Checkout the Starting Source branch
+* Write the code along with the lecture.
+* If you get stuck, refer the Ending Source
+
+**Video quality is not good or video is blur**
+
+Videos go through quality checks before getting uploaded to Udemy. Therefore, if your viewing experience is not good, it might be due to the following reasons:
+
+* Low Internet Bandwith: Check your Internet Connectivity because Udemy will serve video in lower resolution for low Internet bandwidth.
+* Incorrect settings in Udemy Video Player: Adjust video quality in Udemy Video Player. Click the gear icon on the bottom-right corner of the player, and select resolutions of 360p, 480p, 720p and 1080p for the video quality.
+
+**Compilation error in project when using Gradle in Intellij**
+
+Ensure annotation processing is turned on in Intellij. To do so:
+
+1. In IntelliJ, select **File->Settings**.
+1. In the **Settings** dialog box that appears, expand the **Build, Execution, Deployment** node.
+1. On the right pane of the **Settings** dialog box, ensure **Enable annotation processing** check box is checked.
