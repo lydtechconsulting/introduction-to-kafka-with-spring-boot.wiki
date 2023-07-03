@@ -60,7 +60,7 @@ This means another application is already running on port 8080. You need to find
 Getting an error, but cannot find what is different from lesson source code.
 Sometimes it can be a very small difference. You can use Git to report the differences between your code and the example source code for the lesson.
 
-Note: This will only work if you have forked the original source code example to your GitHub repository.
+**Note**: This will only work if you have forked the original source code example to your GitHub repository.
 
 1. Commit all of your changes.
 1. Add remote for original repo - `git remote add kafkaRepo github_url`
