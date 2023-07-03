@@ -24,7 +24,7 @@ Ensure annotation processing is turned on in Intellij.  Without this the IDE wil
 
 * [Getting error - Whitelabel Error Page - This application has no explicit mapping for /error...](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#getting-error---whitelabel-error-page---this-application-has-no-explicit-mapping-for-error)
 * [Project wont start. Getting error: java.net.BindException: Address already in use](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#project-wont-start-getting-error--javanetbindexception-address-already-in-use)
-* [Getting an error, but cannot find what is different from lesson source code.](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#getting-an-error-but-cannot-find-what-is-different-from-lesson-source-code)
+* [How To Compare Branches](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#how-to-compare-branches)
 * [JUnit 5 Tests are not running from Maven](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#junit-5-tests-are-not-running-from-maven)
 * [Error 'No qualifying Bean of type [Java class name] found for dependency...'](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#error-no-qualifying-bean-of-type-java-class-name-found-for-dependency)
 * [How to use the source code of the course?](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#how-to-use-the-source-code-of-the-course)
