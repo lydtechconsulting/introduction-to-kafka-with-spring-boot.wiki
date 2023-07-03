@@ -91,10 +91,9 @@ Videos go through quality checks before getting uploaded to Udemy. Therefore, if
 * Low Internet Bandwith: Check your Internet Connectivity because Udemy will serve video in lower resolution for low Internet bandwidth.
 * Incorrect settings in Udemy Video Player: Adjust video quality in Udemy Video Player. Click the gear icon on the bottom-right corner of the player, and select resolutions of 360p, 480p, 720p and 1080p for the video quality.
 
-**Compilation error in project when using Gradle in Intellij**
+**Compilation error in project in Intellij**
 
 Ensure annotation processing is turned on in Intellij. To do so:
 
-1. In IntelliJ, select **File->Settings**.
-1. In the **Settings** dialog box that appears, expand the **Build, Execution, Deployment** node.
-1. On the right pane of the **Settings** dialog box, ensure **Enable annotation processing** check box is checked.
+1. In IntelliJ **Preferences** expand the **Build, Execution, Deployment** node.
+1. On the right pane of the **Compiler** / **Annotation Processor** dialog box, ensure **Enable annotation processing** check box is checked.
