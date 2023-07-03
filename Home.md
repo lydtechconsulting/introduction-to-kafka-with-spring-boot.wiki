@@ -15,6 +15,26 @@ See this [page](https://github.com/springframeworkguru/spring5webapp/wiki/Java-V
 
 ## Common Problems and FAQs
 
+* [Getting error - Whitelabel Error Page - This application has no explicit mapping for /error...](wiki#getting-error---whitelabel-error-page---this-application-has-no-explicit-mapping-for-error)
+* [Project wont start. Getting error: java.net.BindException: Address already in use](https://github.com/springframeworkguru/spring5webapp/wiki#project-wont-start-getting-error--javanetbindexception-address-already-in-use)
+* [Database tables missing in H2 Database console.](https://github.com/springframeworkguru/spring5webapp/wiki#database-tables-missing-in-h2-database-console)
+* [Multi-Module Maven Project has error 'can't find Main class'](https://github.com/springframeworkguru/spring5webapp/wiki#multi-module-maven-project-has-error-cant-find-main-class)
+* [Getting an error, but cannot find what is different from lesson source code.](https://github.com/springframeworkguru/spring5webapp/wiki#getting-an-error-but-cannot-find-what-is-different-from-lesson-source-code)
+* [Error - java.lang.NoClassDefFoundError: javax/xml/bind/JAXBException](https://github.com/springframeworkguru/spring5webapp/wiki#error---javalangnoclassdeffounderror-javaxxmlbindjaxbexception)
+* [JUnit 5 Tests are not running from Maven](https://github.com/springframeworkguru/spring5webapp/wiki#junit-5-tests-are-not-running-from-maven)
+* [Spring Pet Clinic - CSS is not rendered, page is not styled.](https://github.com/springframeworkguru/spring5webapp/wiki#spring-pet-clinic---css-is-not-rendered-page-is-not-styled)
+* [Error 'No qualifying Bean of type [Java class name] found for dependency...'](https://github.com/springframeworkguru/spring5webapp/wiki#error-no-qualifying-bean-of-type-java-class-name-found-for-dependency)
+* [CircleCI Maven Error - The forked VM terminated without properly saying goodbye. VM crash or System.exit called?](https://github.com/springframeworkguru/spring5webapp/wiki#circleci-maven-error---the-forked-vm-terminated-without-properly-saying-goodbye-vm-crash-or-systemexit-called)
+* [How to use the source code of the course?](https://github.com/springframeworkguru/spring5webapp/wiki#how-to-use-the-source-code-of-the-course)
+* [Video quality is not good or video is blur](https://github.com/springframeworkguru/spring5webapp/wiki#video-quality-is-not-good-or-video-is-blur)
+* [Compilation error in project when using Gradle in Intellij](https://github.com/springframeworkguru/spring5webapp/wiki#compilation-error-in-project-when-using-gradle-in-intellij)
+* [Maven executable not found at: <MAVEN_PATH>\bin\mvn.bat](https://github.com/springframeworkguru/spring5webapp/wiki#maven-executable-not-found)
+* [How to display mappings of incoming requests to controller handler methods in IntelliJ Console?](https://github.com/springframeworkguru/spring5webapp/wiki#how-to-display-mappings-of-incoming-requests-to-controller-handler-methods-in-intellij-console)
+* [Spring Pet Clinic in Java 8 Unable to find main class](https://github.com/springframeworkguru/spring5webapp/wiki#spring-pet-clinic-in-java-8-unable-to-find-main-class)
+* [The Tomcat connector configured to listen on port 8080 failed to start. The port may already be in use or the connector may be misconfigured](https://github.com/springframeworkguru/spring5webapp/wiki#the-tomcat-connector-configured-to-listen-on-port-8080-failed-to-start-the-port-may-already-be-in-use-or-the-connector-may-be-misconfigured)
+* [Cannot prepare the release because you have local modifications: pom.xml:modified](https://github.com/springframeworkguru/spring5webapp/wiki#cannot-prepare-the-release-because-you-have-local-modifications-pomxml-modified)
+* [Getting error cannot find templates](https://github.com/springframeworkguru/spring5webapp/wiki/#getting-error-cannot-find-templates)
+
 ### FAQs
 
 **Getting error - Whitelabel Error Page - This application has no explicit mapping for /error...**
