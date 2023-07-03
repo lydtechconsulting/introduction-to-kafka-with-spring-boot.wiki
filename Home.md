@@ -23,7 +23,7 @@ Ensure annotation processing is turned on in Intellij.  Without this the IDE wil
 ## Common Problems and FAQs
 
 * [Getting error - Whitelabel Error Page - This application has no explicit mapping for /error...](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#getting-error---whitelabel-error-page---this-application-has-no-explicit-mapping-for-error)
-* [Project will not start. Getting error: java.net.BindException: Address already in use](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#project-will-not-start-getting-error--javanetbindexception-address-already-in-use)
+* [Project will not start. Getting error: java.net.BindException: Address already in use](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#project-will-not-start-getting-error-javanetbindexception-address-already-in-use)
 * [How To Compare Branches](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#how-to-compare-branches)
 * [JUnit 5 Tests are not running from Maven](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#junit-5-tests-are-not-running-from-maven)
 * [Error 'No qualifying Bean of type [Java class name] found for dependency...'](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#error-no-qualifying-bean-of-type-java-class-name-found-for-dependency)
