@@ -1,6 +1,6 @@
 This wiki supports the [Introduction to Kafka with Spring Boot](https://www.udemy.com/course/introduction-to-kafka-with-spring-boot) online course.
 
-# Frequently Asked Questions in An Introduction To Kafka With Spring Boot
+# Frequently Asked Questions in an Introduction To Kafka With Spring Boot
 
 ## General Questions
 ### Getting Help with the Course
