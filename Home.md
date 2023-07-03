@@ -47,7 +47,7 @@ Sometimes it can be a very small difference. You can use Git to report the diffe
 
 Note: This will only work if you have forked the original source code example to your GitHub repository.
 
-* Commit all of your changes.
-* Add remote for original repo - `git remote add kafkaRepo github_url`
-* Fetch remote - `git fetch kafkaRepo`
-* Run diff - `git diff HEAD..kafkaRepo/main` <- update branch name from `main` to desired branch for lesson
+1. Commit all of your changes.
+1. Add remote for original repo - `git remote add kafkaRepo github_url`
+1. Fetch remote - `git fetch kafkaRepo`
+1. Run diff - `git diff HEAD..kafkaRepo/main` <- update branch name from `main` to desired branch for lesson
