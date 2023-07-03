@@ -15,7 +15,7 @@ See this [page](https://github.com/springframeworkguru/spring5webapp/wiki/Java-V
 
 ## Common Problems and FAQs
 
-* [Getting error - Whitelabel Error Page - This application has no explicit mapping for /error...](wiki#getting-error---whitelabel-error-page---this-application-has-no-explicit-mapping-for-error)
+* [Getting error - Whitelabel Error Page - This application has no explicit mapping for /error...](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#getting-error---whitelabel-error-page---this-application-has-no-explicit-mapping-for-error)
 * [Project wont start. Getting error: java.net.BindException: Address already in use](https://github.com/springframeworkguru/spring5webapp/wiki#project-wont-start-getting-error--javanetbindexception-address-already-in-use)
 * [Database tables missing in H2 Database console.](https://github.com/springframeworkguru/spring5webapp/wiki#database-tables-missing-in-h2-database-console)
 * [Multi-Module Maven Project has error 'can't find Main class'](https://github.com/springframeworkguru/spring5webapp/wiki#multi-module-maven-project-has-error-cant-find-main-class)
