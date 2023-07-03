@@ -1,5 +1,14 @@
-## Welcome to the Introduction To Kafka With Spring Boot Wiki 
+## Frequently Asked Questions in An Introduction To Kafka With Spring Boot
 
+## General Questions
+### Getting Help with the Course
+You have a number of options for getting help with your Introduction to Kafka with Spring Boot course. See [this page](https://github.com/springframeworkguru/spring5webapp/wiki/Getting-Help-With-the-Course) for how to get help.
+
+### Which IDE Should I Use
+Please see this [page](https://github.com/springframeworkguru/spring5webapp/wiki/Which-IDE-to-Use%3F) for IDE related questions.
+
+### Which Java Version?
+See this [page](https://github.com/springframeworkguru/spring5webapp/wiki/Java-Version) for questions related to which Java version to use.
 
 ### How to Compare Branches 
 <-- DON'T CHANGE THE TITLE OF THIS SECTION AS IT IS LINKED TO FROM THE README -->
