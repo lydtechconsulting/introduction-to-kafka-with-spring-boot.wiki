@@ -3,15 +3,15 @@
 ## General Questions
 ### Getting Help with the Course
 
-You have a number of options for getting help with your Introduction to Kafka with Spring Boot course. See [this page](https://github.com/springframeworkguru/spring5webapp/wiki/Getting-Help-With-the-Course) for how to get help.
+You have a number of options for getting help with your Introduction to Kafka with Spring Boot course. See [this page](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki/Getting-Help-With-the-Course) for how to get help.
 
 ### Which IDE Should I Use
 
-Please see this [page](https://github.com/springframeworkguru/spring5webapp/wiki/Which-IDE-to-Use%3F) for IDE related questions.
+Please see this [page](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki/Which-IDE-to-Use%3F) for IDE related questions.
 
 ### Which Java Version
 
-See this [page](https://github.com/springframeworkguru/spring5webapp/wiki/Java-Version) for questions related to which Java version to use.
+See this [page](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki/Java-Version) for questions related to which Java version to use.
 
 ### Enable Lombok Annotations
 
