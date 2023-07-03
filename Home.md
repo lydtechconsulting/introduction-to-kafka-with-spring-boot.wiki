@@ -71,7 +71,7 @@ Note: This will only work if you have forked the original source code example to
 
 There are several reasons for this, and a lot of bad advice on the internet.
 
-Please see this [blog post!](https://springframework.guru/why-your-junit-5-tests-are-not-running-under-maven/)
+Please see this [blog post](https://springframework.guru/why-your-junit-5-tests-are-not-running-under-maven/).
 
 #### Error 'No qualifying Bean of type [Java class name] found for dependency...'
 
