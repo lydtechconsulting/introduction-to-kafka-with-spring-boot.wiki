@@ -1,4 +1,4 @@
-Which IDE to Use for An Introduction to Kafka with Spring Boot
+# Which IDE to Use for An Introduction to Kafka with Spring Boot
 The instructors for An Introduction to Kafka with Spring Boot uses IntelliJ Community edition for all screencasts.
 
 Please see the following FAQs about IntelliJ and IDEs in general below.
