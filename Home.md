@@ -51,3 +51,24 @@ Note: This will only work if you have forked the original source code example to
 1. Add remote for original repo - `git remote add kafkaRepo github_url`
 1. Fetch remote - `git fetch kafkaRepo`
 1. Run diff - `git diff HEAD..kafkaRepo/main` <- update branch name from `main` to desired branch for lesson
+
+**JUnit 5 Tests are not running from Maven**
+
+There are several reasons for this, and a lot of bad advice on the internet.
+
+Please see this [blog post!](https://springframework.guru/why-your-junit-5-tests-are-not-running-under-maven/)
+
+*Error 'No qualifying Bean of type [Java class name] found for dependency...'*
+
+Spring is looking for a bean of a specific type in the context, but is unable to find it. Error is because Spring has not been configured to create a bean for the Java class indicated in the message.
+
+This may be due to several different reasons, but when troubleshooting - keep in mind Spring is telling you that Java class is missing from the context. You need to tell Spring to create a bean of that type.
+
+Try the following:
+
+Make sure you have a bean of the type configured.
+Is the missing Java class annotated with a Spring stereotype - @Component, @Controller, @RestController, @Service, @Repository?
+Or has the bean been declared in a Java configuration class using the @Bean annotation?
+Is the package of the Java class or configuration class being scanned?
+By default, Spring Boot will do a component scan of the package of the main application class, and all sub-packages. A common mistake is to create a package outside of this package structure. (thus, Spring does not 'see' the configuration)
+If the component is not under the package of the main application class, use the @ComponentScan annotation. See this [link](https://springframework.guru/spring-component-scan/) for additional information.
