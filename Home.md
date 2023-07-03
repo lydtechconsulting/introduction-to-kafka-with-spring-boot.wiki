@@ -22,9 +22,6 @@ Ensure annotation processing is turned on in Intellij.  Without this the IDE wil
 
 ## Common Problems and FAQs
 
-[temp](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#temp)
-
-
 * [Getting error - Whitelabel Error Page - This application has no explicit mapping for /error...](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#getting-error---whitelabel-error-page---this-application-has-no-explicit-mapping-for-error)
 * [Project wont start. Getting error: java.net.BindException: Address already in use](https://github.com/springframeworkguru/spring5webapp/wiki#project-wont-start-getting-error--javanetbindexception-address-already-in-use)
 * [Database tables missing in H2 Database console.](https://github.com/springframeworkguru/spring5webapp/wiki#database-tables-missing-in-h2-database-console)
