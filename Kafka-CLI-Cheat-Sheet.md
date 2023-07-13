@@ -3,6 +3,13 @@ General Kafka CLI Commands
 A quick reference for those commands covered in the course and a few more...
 
 ## Kafka Server
+
+Initialise (KRaft)
+
+`KAFKA_CLUSTER_ID="$(bin/kafka-storage.sh random-uuid)"`
+
+`bin/kafka-storage.sh format -t $KAFKA_CLUSTER_ID -c config/Kraft/server.properties`
+
 Start
 
 `bin/kafka-server-start.sh config/kraft/server.properties`
