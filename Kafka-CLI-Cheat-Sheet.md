@@ -1,5 +1,6 @@
 
 General Kafka CLI Commands
+
 A quick reference for those commands covered in the course and a few more...
 
 ## Kafka Server
@@ -33,7 +34,7 @@ Start the CLI Consumer
 ## CLI Producer
 Start the CLI Producer
 
-`bin/kafka-console-producer.sh --bootstrap-server localhost:9092 _-topic <TOPIC_NAME>`
+`bin/kafka-console-producer.sh --bootstrap-server localhost:9092 --topic <TOPIC_NAME>`
 
 
 ## Topics
