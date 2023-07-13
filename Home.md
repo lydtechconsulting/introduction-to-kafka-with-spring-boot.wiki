@@ -36,7 +36,7 @@ Simply run the following command in your terminal window to generate a UUID:
 
 ### Mockito
 
-The Mockito test library is used throughout this course in unit tests.  More information on Mockito can be found here [[Mockito]]
+The Mockito test library is used throughout this course for unit testing.  More information on Mockito can be found here [[Mockito]]
 
 ## Common Problems and FAQs
 
