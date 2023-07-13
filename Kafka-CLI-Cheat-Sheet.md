@@ -44,7 +44,7 @@ Get Info on topic (describe)
 `bin/kafka-topics.sh --bootstrap-server localhost:9092 --describe --topic <TOPIC_NAME>`
 
 Modify a topic
-- number of partitions
+note this example changes the number of partitions on the topic
 
 `bin/kafka-topics.sh --bootstrap-server localhost:9092 --alter --topic <TOPIC_NAME> --partitions 3`
 
