@@ -2,7 +2,7 @@
 General Kafka CLI Commands
 A quick reference for those commands covered in the course and a few more...
 
-### Kafka Server
+## Kafka Server
 Start
 
 `bin/kafka-server-start.sh config/kraft/server.properties`
@@ -13,7 +13,7 @@ Stop (Clean shutdown)
 `bin/kafka-server-stop.sh`
 
 
-### CLI Consumer
+## CLI Consumer
 Help
 
 `bin/kafka-console-consumer.sh --help`
@@ -23,7 +23,7 @@ Start the CLI Consumer
 `bin/kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic <TOPIC_NAME>`
 
 
-### CLI Producer
+## CLI Producer
 Start the CLI Producer
 
 `bin/kafka-console-producer.sh --bootstrap-server localhost:9092 _-topic <TOPIC_NAME>`
@@ -47,5 +47,28 @@ Modify a topic
 - number of partitions
 
 `bin/kafka-topics.sh --bootstrap-server localhost:9092 --alter --topic <TOPIC_NAME> --partitions 3`
+
+Delete a topic
+
+`bin/kafka-topics.sh --bootstrap-server localhost:9092 --delete --topic <TOPIC_NAME>`
+
+
+## Consumer Groups
+
+List
+
+`bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --list`
+
+Describe (Get more info)
+
+`bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group <GROUP_NAME>`
+
+State
+
+`bin/kafka-consumer-groups.sh --bootstrap-server localhost:9092 --describe --group <GROUP_NAME> --state`
+
+Members of group
+
+`bin/kafka-consumer-groups.sh --bootstrap-server localhost: 9092 --describe --group my.new.group --members`
 
 
