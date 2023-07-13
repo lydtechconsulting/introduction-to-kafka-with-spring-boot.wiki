@@ -35,7 +35,7 @@ example payload - no key
 
 `bin/kafka-console-producer.sh --bootstrap-server localhost:9092 --topic <TOPIC_NAME> --property parse.key=true --property key.separator=:`
 
-example payload - with key.  key here is "123"
+example payload - with key - note the key shown here is "123"
 
 `"123": {"orderId": "00a0836c-7b41-4dce-ae9b-46ccd20f0de3", "item": "item-9"}`
 
