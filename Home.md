@@ -38,6 +38,10 @@ Simply run the following command in your terminal window to generate a UUID:
 
 The Mockito test library is used throughout this course for unit testing.  More information on Mockito can be found here [[Mockito]]
 
+### Getting more information on Kafka
+
+WIP https://www.lydtechconsulting.com/blog.html?group=eda
+
 ## Common Problems and FAQs
 
 * [Getting error - Whitelabel Error Page - This application has no explicit mapping for /error...](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#getting-error---whitelabel-error-page---this-application-has-no-explicit-mapping-for-error)
