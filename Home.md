@@ -25,7 +25,7 @@ Ensure annotation processing is turned on in Intellij.  Without this the IDE wil
 
 ### Kafka CLI Cheat Sheet
 
-A convenient reference page for the CLI commands used on the course and more can be found here [Kafka-CLI-Cheat-Sheet] 
+A convenient reference page for the CLI commands used on the course and more can be found here [[Kafka-CLI-Cheat-Sheet]] 
 
 ### UUID Tool
 
