@@ -29,7 +29,8 @@ A convenient reference page for the CLI commands used on the course and more can
 
 ### UUID Tool
 
-MacOS and Linux platform provide a cli tool for generating UUIDs.  This is a great help when creating data for use in the CLI examples
+MacOS and Linux platform provide a cli tool for generating UUIDs.  This is a great help when creating data for use in the CLI examples.
+Simply run the following command in your terminal window to generate a UUID:
 
 `uuidgen`
 
