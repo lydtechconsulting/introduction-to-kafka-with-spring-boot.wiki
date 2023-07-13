@@ -38,9 +38,9 @@ Simply run the following command in your terminal window to generate a UUID:
 
 The Mockito test library is used throughout this course for unit testing.  More information on Mockito can be found here [[Mockito]]
 
-### Getting more information on Kafka
+### Where to get more information on Kafka
 
-WIP https://www.lydtechconsulting.com/blog.html?group=eda
+Lydtech has a wealth of articles digging deep into Kafka and event driven architectures, which can be found here: (https://www.lydtechconsulting.com/blog.html?group=eda)[Lydtech Blog]
 
 ## Common Problems and FAQs
 
