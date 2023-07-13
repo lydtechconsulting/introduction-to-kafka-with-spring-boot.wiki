@@ -22,6 +22,18 @@ Ensure annotation processing is turned on in Intellij.  Without this the IDE wil
 1. In IntelliJ **Preferences** expand the **Build, Execution, Deployment** node.
 1. On the right pane of the **Compiler** / **Annotation Processor** dialog box, ensure **Enable annotation processing** check box is checked.
 
+
+### Kafka CLI Cheat Sheet
+
+A convenient reference page for the CLI commands used on the course and more can be found here <Kafka-CLI-Cheat-Sheet> 
+
+### UUID Tool
+
+MacOS and Linux platform provide a cli tool for generating UUIDs.  This is a great help when creating data for use in the CLI examples
+
+`uuidgen`
+
+
 ## Common Problems and FAQs
 
 * [Getting error - Whitelabel Error Page - This application has no explicit mapping for /error...](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#getting-error---whitelabel-error-page---this-application-has-no-explicit-mapping-for-error)
