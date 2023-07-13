@@ -77,6 +77,6 @@ State
 
 Members of group
 
-`bin/kafka-consumer-groups.sh --bootstrap-server localhost: 9092 --describe --group my.new.group --members`
+`bin/kafka-consumer-groups.sh --bootstrap-server localhost: 9092 --describe --group <GROUP_NAME> --members`
 
 
