@@ -34,6 +34,12 @@ Simply run the following command in your terminal window to generate a UUID:
 
 `uuidgen`
 
+### Mockito
+
+The Mockito test library is used throughout this course in unit tests.  It allows the developer to easily mock the dependencies of the class under test.  This means that the scope of the unit test is solely on the class under test.  Calls made to the mocked dependencies can then be stubbed, be it to return a particular response or perhaps to throw an exception.  This enables both happy path and unhappy path flows to be unit tested.  The interactions with the mocks can also be verified, for example to ensure a particular method was called a certain number of times.
+
+For more on Mockito see their [documentation](https://site.mockito.org/).
+
 
 ## Common Problems and FAQs
 
