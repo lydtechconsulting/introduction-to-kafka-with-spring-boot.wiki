@@ -40,7 +40,7 @@ The Mockito test library is used throughout this course for unit testing.  More 
 
 ### Where to get more information on Kafka
 
-Lydtech has a wealth of articles digging deep into Kafka and event driven architectures, which can be found here: [Lydtech Blog](https://www.lydtechconsulting.com/blog.html?group=eda)
+Lydtech has a wealth of articles digging deep into Kafka and event driven architecture, which can be found here: [Lydtech Blog](https://www.lydtechconsulting.com/blog.html?group=eda)
 
 ## Common Problems and FAQs
 
