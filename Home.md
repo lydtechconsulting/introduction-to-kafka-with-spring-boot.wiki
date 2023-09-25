@@ -47,6 +47,7 @@ Lydtech has a wealth of articles digging deep into Kafka and Event Driven Archit
 * [Getting error - Whitelabel Error Page - This application has no explicit mapping for /error...](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#getting-error---whitelabel-error-page---this-application-has-no-explicit-mapping-for-error)
 * [Project will not start. Getting error: java.net.BindException: Address already in use](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#project-will-not-start-getting-error-javanetbindexception-address-already-in-use)
 * [How To Compare Branches](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#how-to-compare-branches)
+* [Forking the Git Repositories](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#forking-the-git-repositories)
 * [JUnit 5 Tests are not running from Maven](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#junit-5-tests-are-not-running-from-maven)
 * [Error 'No qualifying Bean of type [Java class name] found for dependency...'](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#error-no-qualifying-bean-of-type-java-class-name-found-for-dependency)
 * [How to use the source code of the course?](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#how-to-use-the-source-code-of-the-course)
@@ -88,6 +89,10 @@ Sometimes it can be a very small difference. You can use Git to report the diffe
 1. Add remote for original repo - `git remote add kafkaRepo github_url`
 1. Fetch remote - `git fetch kafkaRepo`
 1. Run diff - `git diff HEAD..kafkaRepo/main` <- update branch name from `main` to desired branch for lesson
+
+#### Forking the Git Repositories
+
+When forking the Git repos, be sure to unselect the option `Copy the main branch only`.  This ensures all branches are forked.  The branches contain the start and end states of the codebase for each of the coding modules.  These branches are linked to from the resources under each relevant module.
 
 #### JUnit 5 Tests are not running from Maven
 
