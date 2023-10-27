@@ -136,6 +136,6 @@ Videos go through quality checks before getting uploaded to Udemy. Therefore, if
 
 ### Red underlines appear on Spring Beans in Intellij IDE
 
-Spring Beans such as the EmbeddedKafkaBroker and KafkaListenerEndpointRegistry in the integration tests can be marked by the IDE with red underlines.  These can be safely ignored so long as the code still builds and the tests pass.  There are a couple of things to try to remove them:
+Spring Beans such as the `EmbeddedKafkaBroker` and `KafkaListenerEndpointRegistry` in the integration tests can be marked by the IDE with red underlines.  These can be safely ignored so long as the code still builds and the tests pass.  There are a couple of things to try to remove them:
 1. From the Intellij menu, select 'Invalidate Caches'
 2. Alter the IntelliJ settings to mark these as warnings: 'Incorrect autowiring in Spring bean components'
