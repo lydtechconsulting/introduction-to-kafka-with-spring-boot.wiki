@@ -134,7 +134,7 @@ Videos go through quality checks before getting uploaded to Udemy. Therefore, if
 * Low Internet Bandwith: Check your Internet Connectivity because Udemy will serve video in lower resolution for low Internet bandwidth.
 * Incorrect settings in Udemy Video Player: Adjust video quality in Udemy Video Player. Click the gear icon on the bottom-right corner of the player, and select resolutions of 360p, 480p, 720p and 1080p for the video quality.
 
-### Red underlines appear on Spring Beans in Intellij IDE on Integration Test
+### Red underlines appear on Spring Beans in Intellij IDE
 
 The EmbeddedKafkaBroker and KafkaListenerEndpointRegistry beans can have red underlines.  These can be safely ignored so long as the code still builds and the tests pass.  There are a couple of things to try to remove them:
 1. From the Intellij menu, select 'Invalidate Caches'
