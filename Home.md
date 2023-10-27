@@ -52,6 +52,7 @@ Lydtech has a wealth of articles digging deep into Kafka and Event Driven Archit
 * [Error 'No qualifying Bean of type [Java class name] found for dependency...'](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#error-no-qualifying-bean-of-type-java-class-name-found-for-dependency)
 * [How to use the source code of the course?](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#how-to-use-the-source-code-of-the-course)
 * [Video quality is not good or video is blur](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#video-quality-is-not-good-or-video-is-blur)
+* [Red underlines appear on Spring Beans in Intellij IDE](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#red-underlines-appear-on-spring-beans-in-intellij-ide)
 
 ### FAQs
 
@@ -132,3 +133,9 @@ Videos go through quality checks before getting uploaded to Udemy. Therefore, if
 
 * Low Internet Bandwith: Check your Internet Connectivity because Udemy will serve video in lower resolution for low Internet bandwidth.
 * Incorrect settings in Udemy Video Player: Adjust video quality in Udemy Video Player. Click the gear icon on the bottom-right corner of the player, and select resolutions of 360p, 480p, 720p and 1080p for the video quality.
+
+### Red underlines appear on Spring Beans in Intellij IDE on Integration Test
+
+The EmbeddedKafkaBroker and KafkaListenerEndpointRegistry beans can have red underlines.  These can be safely ignored so long as the code still builds and the tests pass.  There are a couple of things to try to remove them:
+1. From the Intellij menu, select 'Invalidate Caches'
+2. Alter the IntelliJ settings to mark these as warnings: 'Incorrect autowiring in Spring bean components'
