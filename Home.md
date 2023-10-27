@@ -52,7 +52,7 @@ Lydtech has a wealth of articles digging deep into Kafka and Event Driven Archit
 * [Error 'No qualifying Bean of type [Java class name] found for dependency...'](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#error-no-qualifying-bean-of-type-java-class-name-found-for-dependency)
 * [How to use the source code of the course?](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#how-to-use-the-source-code-of-the-course)
 * [Video quality is not good or video is blur](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#video-quality-is-not-good-or-video-is-blur)
-* [Red underlines appear on Spring Beans in Intellij IDE](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#red-underlines-appear-on-spring-beans-in-intellij-ide)
+
 
 ### FAQs
 
