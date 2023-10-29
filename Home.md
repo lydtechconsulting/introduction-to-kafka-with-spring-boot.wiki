@@ -15,6 +15,9 @@ Please see this [page](https://github.com/lydtechconsulting/introduction-to-kafk
 
 See this [page](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki/Java-Version) for questions related to which Java version to use.
 
+### Can Kafka Run on Microsoft Windows
+Yes, but it will need to utilise WSL2 (Windows Sub-system for Linux). Details can be found [https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki/Installing-and-Running-Kafka-on-Windows](here)
+
 ### Enable Lombok Annotations
 
 Ensure annotation processing is turned on in Intellij.  Without this the IDE will not be able to compile the project.  To do so:
