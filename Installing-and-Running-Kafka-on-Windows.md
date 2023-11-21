@@ -45,4 +45,6 @@ Now install the downloaded release to a suitable directory. The following instru
 
 
 ## Starting the Kafka Broker and sending and receiving a message
-The instructions for starting the Kafka broker and sending and receiving messages are the same as detailed in the course tutorial, except for any naming differences due to the Kafka version.
+The instructions for starting the Kafka broker and sending and receiving messages are the same as detailed in the course tutorial, except for any naming differences due to the Kafka version. 
+
+When following the instructions for installing and running the Kafka broker on Windows it is important that you use a Linux terminal window and NOT the Windows PowerShell terminal.
