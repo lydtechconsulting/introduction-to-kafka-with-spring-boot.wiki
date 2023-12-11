@@ -56,7 +56,7 @@ Lydtech has a wealth of articles digging deep into Kafka and Event Driven Archit
 * [How to use the source code of the course?](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#how-to-use-the-source-code-of-the-course)
 * [Video quality is not good or video is blur](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#video-quality-is-not-good-or-video-is-blur)
 * [Red underlines appear on Spring Beans in Intellij IDE](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#red-underlines-appear-on-spring-beans-in-intellij-ide)
-* [Error Starting the Kafka Broker ‐ No meta.properties found](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki/Home/_edit#error-starting-the-kafka-broker--no-metaproperties-found)
+* [Error Starting the Kafka Broker ‐ No meta.properties found](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#error-starting-the-kafka-broker--no-metaproperties-found)
 
 ### FAQs
 
