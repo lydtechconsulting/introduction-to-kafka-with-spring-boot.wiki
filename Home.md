@@ -56,6 +56,7 @@ Lydtech has a wealth of articles digging deep into Kafka and Event Driven Archit
 * [How to use the source code of the course?](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#how-to-use-the-source-code-of-the-course)
 * [Video quality is not good or video is blur](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#video-quality-is-not-good-or-video-is-blur)
 * [Red underlines appear on Spring Beans in Intellij IDE](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#red-underlines-appear-on-spring-beans-in-intellij-ide)
+* [Error Starting the Kafka Broker ‐ No meta.properties found](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki/Home/_edit#error-starting-the-kafka-broker--no-metaproperties-found)
 
 ### FAQs
 
@@ -142,3 +143,32 @@ Videos go through quality checks before getting uploaded to Udemy. Therefore, if
 Spring Beans such as the `EmbeddedKafkaBroker` and `KafkaListenerEndpointRegistry` in the integration tests can be marked by the IDE with red underlines.  These can be safely ignored so long as the code still builds and the tests pass.  There are a couple of things to try to remove them:
 1. From the Intellij menu, select `Invalidate Caches`
 2. Alter the IntelliJ settings to mark these as warnings: `Incorrect autowiring in Spring bean components`
+
+
+### Error Starting the Kafka Broker ‐ No meta.properties found
+
+**Problem**
+
+When starting the Kafka broker it fails with the following message:
+
+`ERROR Exiting Kafka due to fatal exception (kafka.Kafka$)
+org.apache.kafka.common.KafkaException: No meta.properties found in /tmp/kraft-combined-logs (have you run `kafka-storage.sh` to format the directory?)`
+
+By default the kafka log directory is created in /tmp e.g /tmp/kraft-combined-logs
+which isn't the best place for it as the /tmp directory often gets cleaned out. 
+
+
+**Solution**
+
+The log location has probably become corrupt or cleaned down and should be re-initialised using 
+
+**`KAFKA_CLUSTER_ID="$(bin/kafka-storage.sh random-uuid)"`**
+
+**`bin/kafka-storage.sh format -t $KAFKA_CLUSTER_ID -c config/kraft/server.properties`**
+
+Then restart the kafka broker
+
+
+A more permanent fix would be to change the location to somewhere other than /tmp 
+This can be achieved by editing the config/kraft/server.properties file and changing the location specified by the **log.dirs** setting
+Then re-initialise the log directory and restart the server by using the commands above
