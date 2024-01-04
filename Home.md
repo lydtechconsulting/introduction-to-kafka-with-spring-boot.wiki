@@ -62,9 +62,13 @@ Lydtech has a wealth of articles digging deep into Kafka and Event Driven Archit
 ### FAQs
 
 #### Error running Integration Tests With Spring Boot 3.2
-This course was designed and implemented using Spring Boot 3.0.  As the version of Spring Boot is upgraded, the dependencies that it brings in are also upgraded (such as the Spring Kafka library).  This can cause a change in behaviour.  This is the case for the Spring Boot integration tests where the test awaits for the partitions to be assigned in the `setUp()` methods before proceeding.  The change means this condition is never satisfied and the test fails.
+The following error can be seen running the Spring Boot integration tests with Spring Boot 3.2:
+```
+java.lang.IllegalStateException: Expected 2 but got 1 partitions
+```
+This course was designed and implemented using Spring Boot `3.0`.  As the version of Spring Boot is upgraded, the dependencies that it brings in are also upgraded (such as the Spring Kafka library).  This can cause a change in behaviour.  This is the case for the Spring Boot integration tests where the test awaits for the partitions to be assigned in the `setUp()` methods before proceeding.  The change means this condition is never satisfied and the test fails.
 
-For compatibility with Spring Boot 3.2.0 and 3.2.1, set the embedded broker partitions count to 1 (it defaults to 2):
+For compatibility with Spring Boot `3.2`, set the embedded broker partitions count to 1 (it defaults to 2):
 ```
 @EmbeddedKafka(controlledShutdown = true, partitions = 1)
 ```
