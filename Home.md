@@ -47,7 +47,7 @@ Lydtech has a wealth of articles digging deep into Kafka and Event Driven Archit
 
 ## Common Problems and FAQs
 
-* [Error running integration tests using Spring Boot 3.2](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#error-running-integration-tests)
+* [Error running integration tests with Spring Boot 3.2](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#error-running-integration-tests-with-spring-boot-3.2)
 * [Getting error - Whitelabel Error Page - This application has no explicit mapping for /error...](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#getting-error---whitelabel-error-page---this-application-has-no-explicit-mapping-for-error)
 * [Project will not start. Getting error: java.net.BindException: Address already in use](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#project-will-not-start-getting-error-javanetbindexception-address-already-in-use)
 * [How To Compare Branches](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#how-to-compare-branches)
@@ -61,7 +61,7 @@ Lydtech has a wealth of articles digging deep into Kafka and Event Driven Archit
 
 ### FAQs
 
-#### Error running Integration Tests
+#### Error running Integration Tests With Spring Boot 3.2
 This course was designed and implemented using Spring Boot 3.0.  As the version of Spring Boot is upgraded, the dependencies that it brings in are also upgraded (such as the Spring Kafka library).  This can cause a change in behaviour.  This is the case for the Spring Boot integration tests where the test awaits for the partitions to be assigned in the `setUp()` methods before proceeding.  The change means this condition is never satisfied and the test fails.
 
 For compatibility with Spring Boot 3.2.0 and 3.2.1, set the embedded broker partitions count to 1 (it defaults to 2):
