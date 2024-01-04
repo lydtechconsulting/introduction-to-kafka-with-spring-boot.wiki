@@ -47,7 +47,7 @@ Lydtech has a wealth of articles digging deep into Kafka and Event Driven Archit
 
 ## Common Problems and FAQs
 
-* [Error running integration tests using Spring Boot 3.2](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#error-running-integration-test)
+* [Error running integration tests using Spring Boot 3.2](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#error-running-integration-tests)
 * [Getting error - Whitelabel Error Page - This application has no explicit mapping for /error...](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#getting-error---whitelabel-error-page---this-application-has-no-explicit-mapping-for-error)
 * [Project will not start. Getting error: java.net.BindException: Address already in use](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#project-will-not-start-getting-error-javanetbindexception-address-already-in-use)
 * [How To Compare Branches](https://github.com/lydtechconsulting/introduction-to-kafka-with-spring-boot/wiki#how-to-compare-branches)
