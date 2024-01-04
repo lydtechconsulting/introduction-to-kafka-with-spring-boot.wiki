@@ -62,7 +62,7 @@ Lydtech has a wealth of articles digging deep into Kafka and Event Driven Archit
 ### FAQs
 
 #### Error running Integration Tests With Spring Boot 3.2
-The following error can be seen running the Spring Boot integration tests with Spring Boot 3.2:
+The following error can be seen running the Spring Boot integration tests with Spring Boot `3.2`:
 ```
 java.lang.IllegalStateException: Expected 2 but got 1 partitions
 ```
