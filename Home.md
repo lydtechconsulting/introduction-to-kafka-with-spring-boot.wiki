@@ -61,7 +61,7 @@ Lydtech has a wealth of articles digging deep into Kafka and Event Driven Archit
 
 ### FAQs
 
-#### Error running integration tests using Spring Boot 3.2
+#### Error running Integration Tests using Spring Boot 3.2
 This course was designed and implemented using Spring Boot 3.0.  As the version of Spring Boot is upgraded, the dependencies that it brings in are also upgraded (such as the Spring Kafka library).  This can cause a change in behaviour.  This is the case for the Spring Boot integration tests where the test awaits for the partitions to be assigned in the `setUp()` methods before proceeding.
 
 For compatibility with Spring Boot 3.2.0 and 3.2.1, set the embedded broker partitions count to 1 (it defaults to 2):
@@ -71,14 +71,15 @@ For compatibility with Spring Boot 3.2.0 and 3.2.1, set the embedded broker part
 
 Alternatively leave the partition count as the default and instead in the `setUp()` methods change the following line:
 ```
-        registry.getListenerContainers().stream()
-                .forEach(container -> ContainerTestUtils.waitForAssignment(container,
-                        container.getContainerProperties().getTopics().length * embeddedKafkaBroker.getPartitionsPerTopic()));
+registry.getListenerContainers().stream()
+    .forEach(container -> ContainerTestUtils.waitForAssignment(container,
+        container.getContainerProperties().getTopics().length * embeddedKafkaBroker.getPartitionsPerTopic()));
 ```
 to:
 ```
-        registry.getListenerContainers().stream()
-                .forEach(container -> ContainerTestUtils.waitForAssignment(container, container.getContainerProperties().getTopics().length));
+registry.getListenerContainers().stream()
+    .forEach(container -> ContainerTestUtils.waitForAssignment(container, 
+        container.getContainerProperties().getTopics().length));
 ```
 
 It is unclear if the Spring Kafka change in behaviour is a bug, so this behaviour may again change in a future version.
